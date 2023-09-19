@@ -2,8 +2,10 @@
 
 ## Labs SYS-255
 
-*[[SYS255-Lab01]]
+*[[SYS255-Lab01]] Setup
 
-*[[SYS255-Lab02]]
+*[[SYS255-Lab02]] DNS and ADDS
+
+*[[SYS255-Lab03]] Linux
 
 ## Labs SEC-260
