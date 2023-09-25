@@ -1,1 +1,1 @@
-Internet Explorer Enhanced Security Configuration is in AD01 under local server in server manager. 
+Internet Explorer Enhanced Security Configuration is in AD01 under local server in server manager. Because I couldn't get putty to download, I used SSH as described in [[SYS255 Lab03]]. 
