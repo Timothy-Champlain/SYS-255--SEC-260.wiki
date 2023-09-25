@@ -8,4 +8,6 @@
 
 *[[SYS255-Lab03]] Linux
 
+*[[SYS255-Lab04]] DHCP
+
 ## Labs SEC-260
