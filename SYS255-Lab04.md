@@ -9,3 +9,4 @@ Internet Explorer Enhanced Security Configuration is in AD01 under local server 
 * `(tab here)range 10.0.5.100 10.0.5.150;`
 * `}`
 
+Run systemctl start dhcpd, then systemctl status dhcpd to make sure it's working. If everything is in order, run systemctl enable dhcpd. This will allow the service to start at boot
