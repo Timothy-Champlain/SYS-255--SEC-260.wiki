@@ -1,0 +1,1 @@
+Internet Explorer Enhanced Security Configuration is in AD01 under local server in server manager. 
