@@ -1,1 +1,12 @@
-Internet Explorer Enhanced Security Configuration is in AD01 under local server in server manager. Because I couldn't get putty to download, I used SSH as described in [[SYS255 Lab03]]. 
+Internet Explorer Enhanced Security Configuration is in AD01 under local server in server manager. Because I couldn't get putty to download, I used SSH as described in [[SYS255 Lab03]]. Run sudo yum install dhcp while SSHed into dhcp box. Edit the config file with vi . Should look like the following (ignore the asterisks) remember i to insert and escape followed by x and enter to save and leave:
+...
+* # see dhcpdconf(5) man page
+* #
+* subnet 10.0.5.0 netmask 255.255.255.0 {
+* (tab here)option routers 10.0.5.2;
+* (tab here)option subnet-mask 255.255.255.0;
+* (tab here)option domain-name "(your name).local";
+* (tab here)option domain-name-servers 10.0.5.5;
+* (tab here)range 10.0.5.100 10.0.5.150;
+* }
+
