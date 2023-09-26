@@ -18,7 +18,7 @@ A few other things...
 * In order to set a lease expiration, edit your dhcpd file (put this above the subnet stuff):
 * `default-lease-time (time in seconds);`
 * `max-lease-time (time in seconds;`
-* ``
+* ` `
 * `ddns-update-style none;`
 * `authoritative;`
-* ``
+* ` `
