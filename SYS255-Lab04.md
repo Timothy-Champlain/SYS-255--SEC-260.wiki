@@ -9,4 +9,6 @@ Internet Explorer Enhanced Security Configuration is in AD01 under local server 
 * `(tab here)range 10.0.5.100 10.0.5.150;`
 * `}`
 
-Run systemctl start dhcpd, then systemctl status dhcpd to make sure it's working. If everything is in order, run systemctl enable dhcpd. This will allow the service to start at boot. Next, we will need to allow DHCP requests through the firewall. Input firewall-cmd --list-all. Next, enter the following: `firewall-cmd --add-service=dhcp --permanent` `firewall-cmd --reload` `firewall-cmd --list-all` this adds dhcp permanently, reloads the firewall to enact the change, and checks to make sure everything is working
+Run systemctl start dhcpd, then systemctl status dhcpd to make sure it's working. If everything is in order, run systemctl enable dhcpd. This will allow the service to start at boot. Next, we will need to allow DHCP requests through the firewall. Input firewall-cmd --list-all. Next, enter the following: `firewall-cmd --add-service=dhcp --permanent` `firewall-cmd --reload` `firewall-cmd --list-all` this adds dhcp permanently, reloads the firewall to enact the change, and checks to make sure everything is working. If dhcp is added, then exit twice to leave the ssh. 
+
+Finally, we will go to our wks-01 vm. As a privileged user, go into ethernet properties, ipv4 properties, and switch to obtain an IP address and DNS server address automatically. 
