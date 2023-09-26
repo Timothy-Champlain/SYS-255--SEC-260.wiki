@@ -22,3 +22,4 @@ A few other things...
 * `ddns-update-style none;`
 * `authoritative;`
 * ` `
+* Don't forget to restart dhcpd with systemctl
