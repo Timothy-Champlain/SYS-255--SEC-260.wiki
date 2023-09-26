@@ -23,3 +23,4 @@ A few other things...
 * `authoritative;`
 * ` `
 * Don't forget to restart dhcpd with systemctl
+* [[SSH and Root]]
