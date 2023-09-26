@@ -6,6 +6,9 @@ In Linux, you can use nmtui to set up the network information. The attached link
 ## Make a new user and login to them as superuser
 For example (do not include #, I use it to differentiate the commands): # useradd (name) # password (name) # (enter your password) # usermod -aG wheel (name) # exit # (name) # (password) # sudo -i # (password)
 
+## SSH
+You can use command ssh name@dhcp01-name to login to your linux machine from powershell
+
 # Exploration
 
 ## New Linux commands
