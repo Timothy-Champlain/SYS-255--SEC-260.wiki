@@ -10,4 +10,6 @@
 
 *[[SYS255-Lab04]] DHCP
 
+*[[SYS255-Lab04]] ADDS and Group Policy
+
 ## Labs SEC-260
