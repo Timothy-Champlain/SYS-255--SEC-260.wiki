@@ -1,0 +1,1 @@
+It is dangerous to allow ssh to access your root directory, since it is easy for attackers to use the elevated privilege to conduct their attacks. To disable root access, use vi to edit the sshd_config file in /etc/ssh. Change the line "PermitRootLogin" from yes to no. Save the file, and restart with systemctl restart sshd.
