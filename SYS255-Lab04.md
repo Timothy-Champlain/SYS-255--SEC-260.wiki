@@ -15,3 +15,10 @@ Finally, we will go to our wks-01 vm. As a privileged user, go into ethernet pro
 
 A few other things...
 * If you want to look up the dhcp requests in your dhcp box, enter `sudo cat /var/log/messages | grep (name of the workstation that made the request)`
+* In order to set a lease expiration, edit your dhcpd file (put this above the subnet stuff):
+* `default-lease-time (time in seconds);`
+* `max-lease-time (time in seconds;`
+* ``
+* `ddns-update-style none;`
+* `authoritative;`
+* ``
