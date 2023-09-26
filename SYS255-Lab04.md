@@ -14,4 +14,4 @@ Run systemctl start dhcpd, then systemctl status dhcpd to make sure it's working
 Finally, we will go to our wks-01 vm. As a privileged user, go into ethernet properties, ipv4 properties, and switch to obtain an IP address and DNS server address automatically. 
 
 A few other things...
-*If you want to look up the dhcp requests in your dhcp box, enter 'sudo cat /var/log/messages | grep (name of the workstation that made the request)'
+* If you want to look up the dhcp requests in your dhcp box, enter `sudo cat /var/log/messages | grep (name of the workstation that made the request)`
