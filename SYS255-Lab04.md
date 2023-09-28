@@ -24,3 +24,4 @@ A few other things...
 * ` `
 * Don't forget to restart dhcpd with systemctl
 * [[SSH and Root]]
+* [[File Permissions]]
