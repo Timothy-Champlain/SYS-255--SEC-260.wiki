@@ -1,1 +1,3 @@
-e
+Under tools, select AD for computers and users. Right click the domain and select new OU. Name it SYS255. Under this OU, make 3 child OUs called Accounts, Computers, and Users. You can create new users in the domain now with these OUs. Right click accounts and create new users Alice Bob and Charlie. When creating a new user in the real world, it is suggested that you make it so they can change their password upon login. Next, move your wks01 machine from the name.local/computers folder into the newly created computers OU. In the groups OU, create a group called "custom-desktop" and add Alice and Bob (not Charlie, rip). You can do this by right clicking the group and choosing properties. 
+
+Returning to the server management window, select tools, group policy management. Under the nested folders, select SYS255. Note that default domain policy is already active here. Right click SYS255 and create a GPO called sys255-desktop. 
