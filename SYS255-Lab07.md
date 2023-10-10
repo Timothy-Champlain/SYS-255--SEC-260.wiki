@@ -1,0 +1,4 @@
+## Lab
+
+## Mapping the S:\ drive to the \\FS01\Sales share for all users in the Sales-Users Group
+Open the Group Management Policy and navigate to the correct OU. Since I only want the users in the aforementioned group, I chose the group folder. Right click the OU, and create a GPO. I named mine Sales - Mapped Drives. Right click the GPO and edit. Under user config, select preferences, windows settings, drive maps. Right click and choose new > mapped drive. Under the general tab, enter the name of the location (in this case \\fs01-timothy\Sales), and choose the S drive letter. Under the common tab, select run in logged on user's security context and item level targeting. Press the targeting button, new item, OU. Find the OU (groups), then apply. Reboot the user's pcs or run gpupdate /force. 
