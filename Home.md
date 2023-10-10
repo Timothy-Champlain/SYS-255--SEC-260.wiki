@@ -12,4 +12,6 @@
 
 *[[SYS255-Lab05]] ADDS and Group Policy
 
+*[[SYS255-Lab07]] Server Core & Remote Administrator Tools
+
 ## Labs SEC-260
