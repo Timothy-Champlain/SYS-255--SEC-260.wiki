@@ -2,6 +2,8 @@
 
 ## Labs SYS-255
 
+*[[READ ME FIRST]]
+
 *[[SYS255-Lab01]] Setup
 
 *[[SYS255-Lab02]] DNS and ADDS
