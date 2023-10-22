@@ -1,3 +1,5 @@
-Following the instructions of previous labs, set up the web01 vm and add it to the DNS and shit. Make sure the network is bridged before you even do anything. You will have to install apache (httpd), and open ports 80 and 443 (firewall-cmd --permanent --add-port=80/tcp). Reload the firewall and apache. 
+Following the instructions of previous labs, set up the web01 vm and add it to the DNS and shit. Make sure the network is bridged before you even do anything. You will have to install apache (sudo yum install -y httpd), and open ports 80 and 443 (firewall-cmd --permanent --add-port=80/tcp). Reload the firewall with firewall-cmd --reload and apache with systemctl enable httpd and systemctl restart httpd. 
 
-Make sure you reload httpd when you change a php file
+Install php with yum install -y php and create a file /var/www/html/index.php. Make sure you reload httpd when you write a php file. 
+
+To join a Linux domain, we must install realmd. run sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd. Now, we will join our windows domain. Run realm join --user=(your domain admin user)@(your domain).local (your domain.local). For me, this was `realm join --user=timothy.price-adm@timothy.local timothy.local` After this, run realm list to make sure you're in the domain. Now, you will be able to ssh into your box using named domain users. For example, `ssh alice@timothy.local@web01-timothy`. Plus, web01 will now appear in the AD computers folder of your domain. 
