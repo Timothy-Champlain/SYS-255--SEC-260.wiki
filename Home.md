@@ -16,4 +16,6 @@
 
 *[[SYS255-Lab07]] Server Core & Remote Administrator Tools
 
+*[[SYS255-Lab08]] Apache Lab
+
 ## Labs SEC-260
