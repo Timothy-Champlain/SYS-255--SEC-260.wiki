@@ -18,4 +18,6 @@
 
 *[[SYS255-Lab08]] Apache Lab
 
+*[[DHCP Down]]
+
 ## Labs SEC-260
