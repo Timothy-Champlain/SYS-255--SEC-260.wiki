@@ -20,4 +20,6 @@
 
 *[[DHCP Down]]
 
+*[[SYS255-Lab12]] Automation
+
 ## Labs SEC-260
